@@ -60,8 +60,13 @@ Get Checkbox State   seletor
 ```
 `seletor`: pode ser um *xpath* que irá identificar o componente na tela
 
-
+### ainda precisam ser estudados
+```robot
 Keyboard Key
-
-
+Press Keys
+Select Options By
+Scroll To Element
+Uncheck Checkbox
+Wait For Elements State
+```
 
